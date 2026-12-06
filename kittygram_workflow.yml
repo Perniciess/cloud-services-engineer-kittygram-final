@@ -158,7 +158,7 @@ jobs:
     - name: Run autotests after deploy
       run: pytest tests/test_connection.py tests/test_dockerhub_images.py
 
-  send_message:
+  telegram-notify:
     runs-on: ubuntu-latest
     needs: auto_tests
     steps:

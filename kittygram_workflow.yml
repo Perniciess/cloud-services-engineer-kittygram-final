@@ -40,6 +40,7 @@ jobs:
       run: npm ci
 
     - name: Run frontend autotests
+      working-directory: frontend
       run: npm test
 
   build_and_push_backend_to_docker_hub:

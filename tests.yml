@@ -1,3 +1,4 @@
-repo_owner: ваш_логин_на_гитхабе
-kittygram_domain: полная ссылка (http://<ip-адрес вашей ВМ>:<порт gateway>) на ваш проект Kittygram
-dockerhub_username: ваш_логин_на_докерхабе 
+repo_owner: perniciess
+kittygram_domain: http://51.250.74.141:80
+dockerhub_username: exzenzia
+EDU_PROVISIONING_ID: 4b0e8ffa-596a-4918-84c7-771ae8ee3524

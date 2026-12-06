@@ -28,7 +28,6 @@ jobs:
       run: python -m flake8 backend/
 
     - name: Run backend autotests
-      working-directory: backend
       run: pytest
 
     - name: Set up Node
